@@ -1,4 +1,4 @@
-package org.cic.ordermanagement.api.controller.auth;
+package org.cic.ordermanagement.api.controller;
 
 import jakarta.validation.Valid;
 import org.cic.ordermanagement.api.DTO.request.customer.*;
