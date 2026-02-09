@@ -1,10 +1,9 @@
-package org.cic.ordermanagement.model;
+package org.cic.ordermanagement.model.entity;
 
 import jakarta.persistence.*;
 import org.hibernate.annotations.ColumnDefault;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
-import org.springframework.boot.context.properties.bind.DefaultValue;
 
 import java.time.Instant;
 

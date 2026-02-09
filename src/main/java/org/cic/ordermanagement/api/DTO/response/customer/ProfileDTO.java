@@ -1,6 +1,6 @@
 package org.cic.ordermanagement.api.DTO.response.customer;
 
-import org.cic.ordermanagement.model.Customer;
+import org.cic.ordermanagement.model.entity.Customer;
 
 public class ProfileDTO {
     private Integer id;

@@ -1,4 +1,4 @@
-package org.cic.ordermanagement.model;
+package org.cic.ordermanagement.model.entity;
 
 import jakarta.persistence.*;
 import org.hibernate.annotations.ColumnDefault;

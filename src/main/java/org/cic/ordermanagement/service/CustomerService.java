@@ -3,7 +3,7 @@ package org.cic.ordermanagement.service;
 import org.cic.ordermanagement.api.DTO.request.customer.*;
 import org.cic.ordermanagement.api.DTO.response.customer.ProfileDTO;
 import org.cic.ordermanagement.exception.ValidationExceptions;
-import org.cic.ordermanagement.model.Customer;
+import org.cic.ordermanagement.model.entity.Customer;
 import org.cic.ordermanagement.model.repository.CustomerRepository;
 import org.cic.ordermanagement.utilities.EmailService;
 import org.cic.ordermanagement.utilities.JwtService;
